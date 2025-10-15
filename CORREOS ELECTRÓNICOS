@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aprendamos sobre el Correo Electrónico</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #f4f6f8;
+      color: #343;
+    }
+    header {
+      background-color: #3a7bd5;
+      color: white;
+      text-align: center;
+      padding: 1.5em;
+    }
+    nav {
+      background-color: #28527a;
+      text-align: center;
+      padding: 0.5em;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1em;
+      font-weight: bold;
+    }
+    section {
+      padding: 2em;
+      max-width: 900px;
+      margin: auto;
+    }
+    footer {
+      background-color: #3a7bd5;
+      color: white;
+      text-align: center;
+      padding: 1em;
+      margin-top: 2em;
+    }
+    .quiz {
+      background-color: #fff;
+      padding: 1em;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    button {
+      background-color: #3a7bd5;
+      color: white;
+      border: none;
+      padding: 0.5em 1em;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #28527a;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Aprendamos sobre el Correo Electrónico 📧</h1>
+    <p>Proyecto escolar "Herramientas Digitales"</p>
+  </header>
+
+  <nav>
+    <a href="#historia">Historia</a>
+    <a href="#crear">Cómo crear</a>
+    <a href="#partes">Partes</a>
+    <a href="#etiqueta">Etiqueta</a>
+    <a href="#quiz">Cuestionario</a>
+  </nav>
+
+  <section id="historia">
+    <h2>Historia del correo electrónico</h2>
+    <p>El correo electrónico nació en los años 70 como una forma de enviar mensajes entre computadoras. Hoy es una herramienta esencial para la comunicación personal, educativa y laboral.</p>
+  </section>
+
+  <section id="crear">
+    <h2>Cómo crear un correo electrónico</h2>
+    <p>1. Elige un servicio como Gmail, Outlook o Yahoo.<br>
+       2. Completa el formulario de registro.<br>
+       3. Elige una contraseña segura.<br>
+       4. ¡Listo! Ya puedes enviar y recibir mensajes.</p>
+  </section>
+
+  <section id="partes">
+    <h2>Partes de un correo electrónico</h2>
+    <ul>
+      <li><strong>Remitente:</strong> quien envía el correo.</li>
+      <li><strong>Destinatario:</strong> quien lo recibe.</li>
+      <li><strong>Asunto:</strong> el tema principal del mensaje.</li>
+      <li><strong>Cuerpo:</strong> el contenido del mensaje.</li>
+      <li><strong>Firma:</strong> información de contacto al final del mensaje.</li>
+    </ul>
+  </section>
+
+  <section id="etiqueta">
+    <h2>Reglas de etiqueta digital</h2>
+    <p>🟢 Usa un lenguaje claro y respetuoso.<br>
+       🟢 Evita escribir en mayúsculas (se interpreta como gritar).<br>
+       🟢 Revisa ortografía y tono antes de enviar.<br>
+       🟢 No compartas información personal o sensible.</p>
+  </section>
+
+  <section id="quiz">
+    <h2>Cuestionario rápido</h2>
+    <div class="quiz">
+      <p>¿Qué parte del correo contiene el tema del mensaje?</p>
+      <button onclick="checkAnswer('asunto')">A) Asunto</button>
+      <button onclick="checkAnswer('firma')">B) Firma</button>
+      <button onclick="checkAnswer('destinatario')">C) Destinatario</button>
+      <p id="resultado"></p>
+    </div>
+  </section>
+  </footer>
+
+  <script>
+    function checkAnswer(ans) {
+      const res = document.getElementById('resultado');
+      if (ans === 'asunto') {
+        res.textContent = "✅ ¡Correcto! El asunto indica el tema del mensaje.";
+      } else {
+        res.textContent = "❌ Incorrecto. Intenta de nuevo.";
+      }
+    }
+  </script>
+</body>
